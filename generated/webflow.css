@@ -1,0 +1,83 @@
+/**
+GENERATED FILE
+
+webflow.css is generated automatically by webflow and is used to expose variables from your webflow design system in your app.
+
+Any changes to this file will be overwritten the next time your app is loaded in the workbench.
+
+In order to override any of these variables, you can redefine them in a CSS file that is imported globally after the webflow.css on your page.
+
+Font imports and @font-face declarations are in fonts.css, which should be imported before this file.
+
+You can learn more about CSS custom properties here:
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties#inheritance_of_custom_properties
+*/
+
+:root {
+  --_apps---typography--heading-font: 'Bodoni Moda', sans-serif;
+  --_apps---typography--body-font: Aileron, Arial, sans-serif;
+  --_apps---typography--button-font: 'Bodoni Moda', sans-serif;
+  --_apps---sizes--radius: 0.25rem;
+  --_apps---colors--background: #fffbfa;
+  --_apps---colors--foreground: #0097b2;
+  --_apps---colors--card: #fffbfa;
+  --_apps---colors--card-foreground: #0097b2;
+  --_apps---colors--popover: #fffbfa;
+  --_apps---colors--popover-foreground: #0097b2;
+  --_apps---colors--primary: #0097b2;
+  --_apps---colors--primary-foreground: #f4efee;
+  --_apps---colors--secondary: #f4efee;
+  --_apps---colors--secondary-foreground: rgba(41, 112, 141, 0.6);
+  --_apps---colors--muted: #f4efee;
+  --_apps---colors--muted-foreground: rgba(41, 112, 141, 0.6);
+  --_apps---colors--accent: #f4efee;
+  --_apps---colors--accent-foreground: rgba(41, 112, 141, 0.6);
+  --_apps---colors--destructive: #d32f2f;
+  --_apps---colors--border: rgba(41, 112, 141, 0.1);
+  --_apps---colors--input: rgba(41, 112, 141, 0.2);
+  --_apps---colors--ring: #0097b2;
+  --_apps---charts--chart-1: oklch(77.7% 0.152 181.912);
+  --_apps---charts--chart-2: oklch(70.4% 0.14 182.503);
+  --_apps---charts--chart-3: #0097b2;
+  --_apps---charts--chart-4: oklch(51.1% 0.096 186.391);
+  --_apps---charts--chart-5: oklch(43.7% 0.078 188.216);
+  --_apps---sidebar--sidebar: #fffbfa;
+  --_apps---sidebar--sidebar-foreground: #0097b2;
+  --_apps---sidebar--sidebar-primary: #0097b2;
+  --_apps---sidebar--sidebar-primary-foreground: #f4efee;
+  --_apps---sidebar--sidebar-accent: #f4efee;
+  --_apps---sidebar--sidebar-accent-foreground: rgba(41, 112, 141, 0.6);
+  --_apps---sidebar--sidebar-border: rgba(41, 112, 141, 0.2);
+  --_apps---sidebar--sidebar-ring: #0097b2;
+  --_apps---colors--background-dark: #097b8f;
+  --_apps---colors--foreground-dark: #fffbfa;
+  --_apps---colors--card-dark: #097b8f;
+  --_apps---colors--card-foreground-dark: #fffbfa;
+  --_apps---colors--popover-dark: #097b8f;
+  --_apps---colors--popover-foreground-dark: #fffbfa;
+  --_apps---colors--primary-dark: #0097b2;
+  --_apps---colors--primary-foreground-dark: #f4efee;
+  --_apps---colors--secondary-dark: #097b8f;
+  --_apps---colors--secondary-foreground-dark: rgba(255, 251, 242, 0.6);
+  --_apps---colors--muted-dark: rgba(41, 112, 141, 0.8);
+  --_apps---colors--muted-foreground-dark: rgba(255, 251, 242, 0.6);
+  --_apps---colors--accent-dark: rgba(41, 112, 141, 0.8);
+  --_apps---colors--accent-foreground-dark: rgba(255, 251, 242, 0.6);
+  --_apps---colors--destructive-dark: #d9534f;
+  --_apps---colors--border-dark: rgba(255, 251, 242, 0.2);
+  --_apps---colors--input-dark: rgba(255, 251, 242, 0.1);
+  --_apps---colors--ring-dark: #0097b2;
+  --_apps---charts--chart-1-dark: #33a6c1;
+  --_apps---charts--chart-2-dark: #1f8ba8;
+  --_apps---charts--chart-3-dark: #0097b2;
+  --_apps---charts--chart-4-dark: #00738a;
+  --_apps---charts--chart-5-dark: #005f73;
+  --_apps---sidebar--sidebar-dark: #097b8f;
+  --_apps---sidebar--sidebar-foreground-dark: #fffbfa;
+  --_apps---sidebar--sidebar-primary-dark: #0097b2;
+  --_apps---sidebar--sidebar-primary-foreground-dark: #f4efee;
+  --_apps---sidebar--sidebar-accent-dark: #097b8f;
+  --_apps---sidebar--sidebar-accent-foreground-dark: rgba(255, 251, 242, 0.6);
+  --_apps---sidebar--sidebar-border-dark: rgba(255, 251, 242, 0.1);
+  --_apps---sidebar--sidebar-ring-dark: #0097b2;
+}
